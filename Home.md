@@ -4,7 +4,7 @@ Litium is a free fantasy console and game framework.
 
 # Create a game
 
-1. For debug purposes, until the version 1.0.0 the engine have a way to create projects directly by "no game loaded" screen.
+1. For debug purposes, since the version 1.0.0 the engine have a way to create projects directly by "no game loaded" screen.
 Press [1] on your keyboard to create a template for a project.
 
 OBS: Is highly recommended you have some Lua knowledge before you start create games with this engine, and have all Lua workspace set up with your text editor and Lua compiler on `%Path%`.
